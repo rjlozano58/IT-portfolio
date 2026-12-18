@@ -11,7 +11,7 @@ export const jobs: Job[] = [
     company: "Sandbox - Apple Community Education Initiative",
     dates: "Jun 2025 - Present",
     description: [
-      "Lead the Swift 101 program, tracking attendance and student outcomes and delivering progress reports to program leadership.",
+      "Lead the Swift 101 program, tracking attendance and student outcomes and delivering quarterly progress reports to program leadership.",
       "Onboard and train new instructors on curriculum, classroom technology, and program procedures to bring them up to speed quickly.",
       "Write and maintain Swift 101 curriculum adopted for high school students, community college students, and partner organizations across Chicago.",
       "Taught multiple 8-week Swift and SwiftUI courses, achieving a 100% pass rate on the Swift Associate certification exam.",

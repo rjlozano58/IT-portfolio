@@ -78,7 +78,7 @@ export const projects: Project[] = [
     title: "Summers with Everyone Can Code - From Teaching Assistant to Instructor",
     summary: "I first joined Everyone Can Code as a student in its AI + Entrepreneurship program in 2023. That led to an iOS Developer Internship, where my team built Chivi, an app for exploring Chicago by public transit, and deployed it to the App Store. The program gave me my start in tech, so I came back to give that same start to others: first as a Teaching Assistant in summer 2025, then as a Swift Instructor leading my own cohort in summer 2026.",
     images: [
-       "storybloom_at_apple.jpeg", "storybloom_and_me.jpeg", "/ecc_2026\ showcase.jpeg"
+       "P1090654.JPG", "P1090572(2).jpg", "storybloom_at_apple.jpeg", "storybloom_and_me.jpeg", "/ecc_2026\ showcase.jpeg"
     ],
     tags: ["Leading", "Public Speaking", "Presentation Skills", "Captivating an Audience"],
     details: {
