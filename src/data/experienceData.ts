@@ -7,7 +7,7 @@ export type Job = {
 
 export const jobs: Job[] = [
   {
-    title: "Swift Programming Instructor",
+    title: "Swift Programming Instructor and Head of Operations",
     company: "Sandbox - Apple Community Education Initiative",
     dates: "Jun 2025 - Present",
     description: [

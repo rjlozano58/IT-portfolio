@@ -59,7 +59,7 @@ export const projects: Project[] = [
     title: "Hardware Repairs and Upgrades",
     summary: "Diagnosing and repairing hardware, software, and performance issues on laptops and other devices for family, friends, and myself, replacing failed components and upgrading hardware to extend device life.",
     images: [
-      "/hp_battery_removal.png"
+      "/hp_battery_removal.png", "IMG_9112.jpeg", "IMG_9117.jpeg", "IMG_9119.jpeg"
     ],
     tags: ["Hardware Repair", "Hardware Upgrades", "Troubleshooting", "Machine Maintenance"],
     details: {
